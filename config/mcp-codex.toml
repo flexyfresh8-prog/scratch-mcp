@@ -1,0 +1,4 @@
+# Codex CLI / Codex config (~/.codex/config.toml)
+[mcp_servers.scratchmcp]
+command = "node"
+args = ["C:/path/to/scratchmcp/packages/server/dist/index.js", "--stdio"]

@@ -1,0 +1,544 @@
+{
+  "targets": [
+    {
+      "isStage": true,
+      "name": "Stage",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {
+        "h8a6hgXnIfxvTi3a6mXT": "go_level1",
+        "jgQwmuQibYFgCR94I0YG": "go_level2",
+        "WndU225tRFTRQGgTkm6g": "go_win",
+        "2TX7fwycPt9OI3AWnEMf": "show_hero"
+      },
+      "blocks": {
+        "UGQnubYvgfkm0fmfMaEk": {
+          "opcode": "event_whenflagclicked",
+          "next": "Qp2qMJouaaALl4mxXMsq",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "Qp2qMJouaaALl4mxXMsq": {
+          "opcode": "looks_switchbackdropto",
+          "next": "OHkdgAuAKNv4gYG3ArGa",
+          "parent": "UGQnubYvgfkm0fmfMaEk",
+          "inputs": {
+            "BACKDROP": [
+              1,
+              [
+                10,
+                "menu"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "OHkdgAuAKNv4gYG3ArGa": {
+          "opcode": "looks_hideallsprites",
+          "next": null,
+          "parent": "Qp2qMJouaaALl4mxXMsq",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 60,
+          "y": 160
+        },
+        "LSaqvyE16ZqtzHpJb5Yk": {
+          "opcode": "event_whenkeypressed",
+          "next": "PSrlpY1CLxCKWQh2BNYr",
+          "parent": null,
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "PSrlpY1CLxCKWQh2BNYr": {
+          "opcode": "event_broadcast",
+          "next": null,
+          "parent": "LSaqvyE16ZqtzHpJb5Yk",
+          "inputs": {
+            "BROADCAST_INPUT": [
+              1,
+              [
+                11,
+                "go_level1",
+                "h8a6hgXnIfxvTi3a6mXT"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "4yn9D1MpQhhYbWd7DrsV": {
+          "opcode": "event_whenkeypressed",
+          "next": "Mhezg5d0ftuzG17gEApd",
+          "parent": null,
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              [
+                4,
+                "2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "Mhezg5d0ftuzG17gEApd": {
+          "opcode": "event_broadcast",
+          "next": null,
+          "parent": "4yn9D1MpQhhYbWd7DrsV",
+          "inputs": {
+            "BROADCAST_INPUT": [
+              1,
+              [
+                11,
+                "go_level2",
+                "jgQwmuQibYFgCR94I0YG"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "sjYUPMHw0mcxQohEEkcX": {
+          "opcode": "event_whenkeypressed",
+          "next": "BdBNtdqLO2SNP4ODmXxW",
+          "parent": null,
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              [
+                4,
+                "3"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "BdBNtdqLO2SNP4ODmXxW": {
+          "opcode": "event_broadcast",
+          "next": null,
+          "parent": "sjYUPMHw0mcxQohEEkcX",
+          "inputs": {
+            "BROADCAST_INPUT": [
+              1,
+              [
+                11,
+                "go_win",
+                "WndU225tRFTRQGgTkm6g"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "93YCDsdIt7OVAb2QApbL": {
+          "opcode": "event_whenbroadcastreceived",
+          "next": "4mIcgQsiVqbu3xG5M1AD",
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "BROADCAST_OPTION": [
+              "go_level1",
+              "h8a6hgXnIfxvTi3a6mXT"
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "4mIcgQsiVqbu3xG5M1AD": {
+          "opcode": "looks_switchbackdropto",
+          "next": "o1quLe4LAIoYlyggjW5C",
+          "parent": "93YCDsdIt7OVAb2QApbL",
+          "inputs": {
+            "BACKDROP": [
+              1,
+              [
+                10,
+                "level1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "o1quLe4LAIoYlyggjW5C": {
+          "opcode": "event_broadcast",
+          "next": null,
+          "parent": "4mIcgQsiVqbu3xG5M1AD",
+          "inputs": {
+            "BROADCAST_INPUT": [
+              1,
+              [
+                11,
+                "show_hero",
+                "2TX7fwycPt9OI3AWnEMf"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 60,
+          "y": 160
+        },
+        "L0IEK0pxrWKxO57So2aZ": {
+          "opcode": "event_whenbroadcastreceived",
+          "next": "nr4wRv6wYfFIIVa1YNjl",
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "BROADCAST_OPTION": [
+              "go_level2",
+              "jgQwmuQibYFgCR94I0YG"
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "nr4wRv6wYfFIIVa1YNjl": {
+          "opcode": "looks_switchbackdropto",
+          "next": "Jn7QOnKYzCBbcxs5kPVm",
+          "parent": "L0IEK0pxrWKxO57So2aZ",
+          "inputs": {
+            "BACKDROP": [
+              1,
+              [
+                10,
+                "level2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "Jn7QOnKYzCBbcxs5kPVm": {
+          "opcode": "event_broadcast",
+          "next": null,
+          "parent": "nr4wRv6wYfFIIVa1YNjl",
+          "inputs": {
+            "BROADCAST_INPUT": [
+              1,
+              [
+                11,
+                "show_hero",
+                "2TX7fwycPt9OI3AWnEMf"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 60,
+          "y": 160
+        },
+        "1nEoskKZPcguDtP4AZFG": {
+          "opcode": "event_whenbroadcastreceived",
+          "next": "lhD6FbFsuJV2rW1VCs3F",
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "BROADCAST_OPTION": [
+              "go_win",
+              "WndU225tRFTRQGgTkm6g"
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "lhD6FbFsuJV2rW1VCs3F": {
+          "opcode": "looks_switchbackdropto",
+          "next": "lT4SOzYUMzTu9ffM66Cf",
+          "parent": "1nEoskKZPcguDtP4AZFG",
+          "inputs": {
+            "BACKDROP": [
+              1,
+              [
+                10,
+                "win"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "lT4SOzYUMzTu9ffM66Cf": {
+          "opcode": "looks_hideallsprites",
+          "next": null,
+          "parent": "lhD6FbFsuJV2rW1VCs3F",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 60,
+          "y": 160
+        },
+        "4ExUh43BWkjinQAzPPsz": {
+          "opcode": "event_whenkeypressed",
+          "next": "ZpFJZiKXi9QtMLvlGvG5",
+          "parent": null,
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              [
+                10,
+                "q"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "ZpFJZiKXi9QtMLvlGvG5": {
+          "opcode": "control_stop",
+          "next": null,
+          "parent": "4ExUh43BWkjinQAzPPsz",
+          "inputs": {},
+          "fields": {
+            "STOP_OPTION": [
+              "all"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        }
+      },
+      "comments": {},
+      "costumes": [
+        {
+          "name": "backdrop1",
+          "dataFormat": "svg",
+          "assetId": "b85c97434934ece9b941c3187e958e3e",
+          "md5ext": "b85c97434934ece9b941c3187e958e3e.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "name": "menu",
+          "dataFormat": "svg",
+          "assetId": "074a8a8a4e15545e3a8d3d4ba46ef161",
+          "md5ext": "074a8a8a4e15545e3a8d3d4ba46ef161.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "name": "level1",
+          "dataFormat": "svg",
+          "assetId": "5d935f03368e072ebe41cf322b843776",
+          "md5ext": "5d935f03368e072ebe41cf322b843776.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "name": "level2",
+          "dataFormat": "svg",
+          "assetId": "d00734884dde65900efdd495e7b1f261",
+          "md5ext": "d00734884dde65900efdd495e7b1f261.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "name": "win",
+          "dataFormat": "svg",
+          "assetId": "955ec0e1f5b69f221401967cc84126a5",
+          "md5ext": "955ec0e1f5b69f221401967cc84126a5.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ],
+      "sounds": [],
+      "currentCostume": 0,
+      "volume": 100,
+      "layerOrder": 0,
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on"
+    },
+    {
+      "isStage": false,
+      "name": "Hero",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "qxB34QqpFoi2Og3UMYm8": {
+          "opcode": "event_whenflagclicked",
+          "next": "NduzTL3Msz0koXda9nkX",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "NduzTL3Msz0koXda9nkX": {
+          "opcode": "looks_hide",
+          "next": null,
+          "parent": "qxB34QqpFoi2Og3UMYm8",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "mtf2P5MDyPrVQliR9u6f": {
+          "opcode": "event_whenbroadcastreceived",
+          "next": "IRvm6PqadjU3z5YRmBjH",
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "BROADCAST_OPTION": [
+              "show_hero",
+              "2TX7fwycPt9OI3AWnEMf"
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "IRvm6PqadjU3z5YRmBjH": {
+          "opcode": "looks_show",
+          "next": "SQ5qehPrHfVf9mRmtxPd",
+          "parent": "mtf2P5MDyPrVQliR9u6f",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "SQ5qehPrHfVf9mRmtxPd": {
+          "opcode": "looks_gotofrontback",
+          "next": "GDRRNhPUfN4I8KfPyCxm",
+          "parent": "IRvm6PqadjU3z5YRmBjH",
+          "inputs": {},
+          "fields": {
+            "FRONT_BACK": [
+              "front"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 60,
+          "y": 160
+        },
+        "GDRRNhPUfN4I8KfPyCxm": {
+          "opcode": "motion_gotoxy",
+          "next": null,
+          "parent": "SQ5qehPrHfVf9mRmtxPd",
+          "inputs": {
+            "X": [
+              1,
+              [
+                4,
+                0
+              ]
+            ],
+            "Y": [
+              1,
+              [
+                4,
+                -100
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 70,
+          "y": 220
+        }
+      },
+      "comments": {},
+      "costumes": [
+        {
+          "name": "Hero",
+          "dataFormat": "svg",
+          "assetId": "ded0f5a948b5cf823fc12fd2697495e6",
+          "md5ext": "ded0f5a948b5cf823fc12fd2697495e6.svg",
+          "rotationCenterX": 24,
+          "rotationCenterY": 24
+        }
+      ],
+      "sounds": [],
+      "currentCostume": 0,
+      "volume": 100,
+      "layerOrder": 1,
+      "visible": true,
+      "x": 0,
+      "y": -100,
+      "size": 100,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    }
+  ],
+  "monitors": [],
+  "extensions": [],
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "0.0.0",
+    "agent": "scratchmcp"
+  }
+}

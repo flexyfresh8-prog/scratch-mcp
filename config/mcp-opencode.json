@@ -1,0 +1,9 @@
+{
+  "mcp": {
+    "scratchmcp": {
+      "type": "local",
+      "command": ["node", "C:/path/to/scratchmcp/packages/server/dist/index.js", "--stdio"],
+      "enabled": true
+    }
+  }
+}

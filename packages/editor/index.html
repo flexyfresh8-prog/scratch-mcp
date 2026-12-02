@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ScratchMCP Editor</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand">Scratch<span>MCP</span></div>
+    <div id="conn" class="conn off"><span class="dot"></span><span id="conn-text">disconnected</span></div>
+    <div class="spacer"></div>
+    <button id="btn-undo" title="Undo">↶</button>
+    <button id="btn-redo" title="Redo">↷</button>
+    <button id="btn-run" class="primary" title="Run (green flag)">▶</button>
+    <button id="btn-stop" title="Stop">■</button>
+    <button id="btn-theme" title="Toggle dark mode">◐</button>
+  </header>
+  <main id="layout">
+    <aside id="left">
+      <section class="panel">
+        <h3>Sprites</h3>
+        <ul id="sprite-list" class="list"></ul>
+      </section>
+      <section class="panel">
+        <h3>Costumes</h3>
+        <div id="costume-list" class="thumbs"></div>
+      </section>
+      <section class="panel grow">
+        <h3>Variables</h3>
+        <div id="var-monitor" class="vars"></div>
+      </section>
+    </aside>
+    <section id="center">
+      <div id="stage-wrap">
+        <canvas id="stage"></canvas>
+      </div>
+      <div id="tabs">
+        <button class="tab active" data-tab="blocks">Blocks</button>
+        <button class="tab" data-tab="ai">AI Activity</button>
+      </div>
+      <div id="blocks-pane" class="pane active"><div id="workspace"></div></div>
+      <div id="ai-pane" class="pane"><div id="ai-log" class="log"></div></div>
+    </section>
+    <aside id="right">
+      <section class="panel">
+        <h3>Inspector</h3>
+        <div id="sprite-state" class="kv"></div>
+      </section>
+      <section class="panel grow">
+        <h3>Tool History</h3>
+        <div id="tool-history" class="log small"></div>
+      </section>
+    </aside>
+  </main>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

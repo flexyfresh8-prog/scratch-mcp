@@ -1,0 +1,9 @@
+{
+  "sprite": "Sprite1",
+  "script": [
+    { "hat": "green_flag" },
+    { "op": "looks_say", "in": { "MESSAGE": "Hello from ScratchMCP!" } },
+    { "wait": { "secs": 2 } },
+    { "op": "looks_say", "in": { "MESSAGE": "" } }
+  ]
+}

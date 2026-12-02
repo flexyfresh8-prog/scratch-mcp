@@ -1,0 +1,1067 @@
+{
+  "targets": [
+    {
+      "isStage": true,
+      "name": "Stage",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "KJtKvmWYYRTt0nIgAJce": {
+          "opcode": "event_whenflagclicked",
+          "next": "0JQNj5lIEWZPih7DeymM",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "0JQNj5lIEWZPih7DeymM": {
+          "opcode": "looks_switchbackdropto",
+          "next": "eGyxAaYQb5p10hheIimg",
+          "parent": "KJtKvmWYYRTt0nIgAJce",
+          "inputs": {
+            "BACKDROP": [
+              1,
+              [
+                10,
+                "roadA"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "YsGkaYEcpnxr7dF1iDLr": {
+          "opcode": "looks_nextbackdrop",
+          "next": "hASvyeKabqy5Tt0zPINk",
+          "parent": "eGyxAaYQb5p10hheIimg",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "hASvyeKabqy5Tt0zPINk": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "YsGkaYEcpnxr7dF1iDLr",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                0.12
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "eGyxAaYQb5p10hheIimg": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "0JQNj5lIEWZPih7DeymM",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "YsGkaYEcpnxr7dF1iDLr"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 60,
+          "y": 160
+        }
+      },
+      "comments": {},
+      "costumes": [
+        {
+          "name": "backdrop1",
+          "dataFormat": "svg",
+          "assetId": "b85c97434934ece9b941c3187e958e3e",
+          "md5ext": "b85c97434934ece9b941c3187e958e3e.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "name": "roadA",
+          "dataFormat": "svg",
+          "assetId": "e05d9aca7dd8dcd02459dc2b62503ed8",
+          "md5ext": "e05d9aca7dd8dcd02459dc2b62503ed8.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "name": "roadB",
+          "dataFormat": "svg",
+          "assetId": "a73f806fff17464364d01650d47d1cb8",
+          "md5ext": "a73f806fff17464364d01650d47d1cb8.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ],
+      "sounds": [],
+      "currentCostume": 0,
+      "volume": 100,
+      "layerOrder": 0,
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on"
+    },
+    {
+      "isStage": false,
+      "name": "Car",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "m0QqO0O2SVbhXTNIBXiZ": {
+          "opcode": "event_whenflagclicked",
+          "next": "vmISBYAt0CgjfLQiNln5",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "vmISBYAt0CgjfLQiNln5": {
+          "opcode": "motion_setrotationstyle",
+          "next": "SeuZzzuXBzlH18pg6Fnb",
+          "parent": "m0QqO0O2SVbhXTNIBXiZ",
+          "inputs": {},
+          "fields": {
+            "STYLE": [
+              "don't rotate"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "SeuZzzuXBzlH18pg6Fnb": {
+          "opcode": "motion_gotoxy",
+          "next": "sdffgUvvL4JbswL9LUlK",
+          "parent": "vmISBYAt0CgjfLQiNln5",
+          "inputs": {
+            "X": [
+              1,
+              [
+                4,
+                0
+              ]
+            ],
+            "Y": [
+              1,
+              [
+                4,
+                -120
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 60,
+          "y": 160
+        },
+        "0aJLdI5H4TLsL1e55sru": {
+          "opcode": "motion_changexby",
+          "next": null,
+          "parent": "m76HKOAryFkkBnklIvhW",
+          "inputs": {
+            "DX": [
+              1,
+              [
+                4,
+                5
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "4XmFyE6TyARObacso1yx": {
+          "opcode": "sensing_keypressed",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              [
+                10,
+                "right arrow"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 220,
+          "y": 4300
+        },
+        "m76HKOAryFkkBnklIvhW": {
+          "opcode": "control_if",
+          "next": "ppvvcnPQ1UWLvhMokkwL",
+          "parent": "sdffgUvvL4JbswL9LUlK",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "4XmFyE6TyARObacso1yx"
+            ],
+            "SUBSTACK": [
+              2,
+              "0aJLdI5H4TLsL1e55sru"
+            ],
+            "SUBSTACK2": [
+              2,
+              null
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "Y64cdHBlgfs8S1wEc7aa": {
+          "opcode": "motion_changexby",
+          "next": null,
+          "parent": "ppvvcnPQ1UWLvhMokkwL",
+          "inputs": {
+            "DX": [
+              1,
+              [
+                4,
+                -5
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "H6ahoWUozcTwu9N4t3Vl": {
+          "opcode": "sensing_keypressed",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              [
+                10,
+                "left arrow"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 160,
+          "y": 4480
+        },
+        "ppvvcnPQ1UWLvhMokkwL": {
+          "opcode": "control_if",
+          "next": "xfjwE1VZg0ywb2jJScNS",
+          "parent": "m76HKOAryFkkBnklIvhW",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "H6ahoWUozcTwu9N4t3Vl"
+            ],
+            "SUBSTACK": [
+              2,
+              "Y64cdHBlgfs8S1wEc7aa"
+            ],
+            "SUBSTACK2": [
+              2,
+              null
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "RyPr7zYbeGwZkWbG8hln": {
+          "opcode": "motion_changeyby",
+          "next": null,
+          "parent": "xfjwE1VZg0ywb2jJScNS",
+          "inputs": {
+            "DY": [
+              1,
+              [
+                4,
+                4
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "GICiHgT3n7Gh0WgnSNHt": {
+          "opcode": "sensing_keypressed",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              [
+                10,
+                "up arrow"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 100,
+          "y": 4660
+        },
+        "xfjwE1VZg0ywb2jJScNS": {
+          "opcode": "control_if",
+          "next": "pYBcoAUSo7NOqJwByteK",
+          "parent": "ppvvcnPQ1UWLvhMokkwL",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "GICiHgT3n7Gh0WgnSNHt"
+            ],
+            "SUBSTACK": [
+              2,
+              "RyPr7zYbeGwZkWbG8hln"
+            ],
+            "SUBSTACK2": [
+              2,
+              null
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 60,
+          "y": 160
+        },
+        "42uPHmgc1bdamIRKejfq": {
+          "opcode": "motion_changeyby",
+          "next": null,
+          "parent": "pYBcoAUSo7NOqJwByteK",
+          "inputs": {
+            "DY": [
+              1,
+              [
+                4,
+                -4
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "MFArZXoBIkUyUbm8ux3r": {
+          "opcode": "sensing_keypressed",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              [
+                10,
+                "down arrow"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 4840
+        },
+        "pYBcoAUSo7NOqJwByteK": {
+          "opcode": "control_if",
+          "next": "QjqN3taYlzcRbLY0p2hz",
+          "parent": "xfjwE1VZg0ywb2jJScNS",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "MFArZXoBIkUyUbm8ux3r"
+            ],
+            "SUBSTACK": [
+              2,
+              "42uPHmgc1bdamIRKejfq"
+            ],
+            "SUBSTACK2": [
+              2,
+              null
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 70,
+          "y": 220
+        },
+        "PzwZmVaIK4VF4fh65Ncw": {
+          "opcode": "motion_setx",
+          "next": null,
+          "parent": "QjqN3taYlzcRbLY0p2hz",
+          "inputs": {
+            "X": [
+              1,
+              [
+                4,
+                200
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "oi7T3Zfvd5ENEpcdd8PK": {
+          "opcode": "sensing_of",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OBJECT": [
+              1,
+              [
+                10,
+                "Car"
+              ]
+            ]
+          },
+          "fields": {
+            "PROPERTY": [
+              "x position"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 130,
+          "y": 5170
+        },
+        "e877cuhzlkycCynYPLjn": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "oi7T3Zfvd5ENEpcdd8PK"
+            ],
+            "OPERAND2": [
+              1,
+              [
+                4,
+                200
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 190,
+          "y": 4990
+        },
+        "QjqN3taYlzcRbLY0p2hz": {
+          "opcode": "control_if",
+          "next": "swYHshcIR95jmpcvybaF",
+          "parent": "pYBcoAUSo7NOqJwByteK",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "e877cuhzlkycCynYPLjn"
+            ],
+            "SUBSTACK": [
+              2,
+              "PzwZmVaIK4VF4fh65Ncw"
+            ],
+            "SUBSTACK2": [
+              2,
+              null
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 80,
+          "y": 280
+        },
+        "MHddTEIzhoarVGvZax1g": {
+          "opcode": "motion_setx",
+          "next": null,
+          "parent": "swYHshcIR95jmpcvybaF",
+          "inputs": {
+            "X": [
+              1,
+              [
+                4,
+                -200
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "yC8InhXX1OE9rJAT670Y": {
+          "opcode": "sensing_of",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OBJECT": [
+              1,
+              [
+                10,
+                "Car"
+              ]
+            ]
+          },
+          "fields": {
+            "PROPERTY": [
+              "x position"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 220,
+          "y": 5500
+        },
+        "vtT79eeepSy1Bm9V7s4W": {
+          "opcode": "operator_lt",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "yC8InhXX1OE9rJAT670Y"
+            ],
+            "OPERAND2": [
+              1,
+              [
+                4,
+                -200
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 70,
+          "y": 5350
+        },
+        "swYHshcIR95jmpcvybaF": {
+          "opcode": "control_if",
+          "next": "uM3beu7oMbIxwAQXa8mk",
+          "parent": "QjqN3taYlzcRbLY0p2hz",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "vtT79eeepSy1Bm9V7s4W"
+            ],
+            "SUBSTACK": [
+              2,
+              "MHddTEIzhoarVGvZax1g"
+            ],
+            "SUBSTACK2": [
+              2,
+              null
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 90,
+          "y": 340
+        },
+        "pccNwCz3uZV43McSihVa": {
+          "opcode": "motion_sety",
+          "next": null,
+          "parent": "uM3beu7oMbIxwAQXa8mk",
+          "inputs": {
+            "Y": [
+              1,
+              [
+                4,
+                160
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "vwNJzvtcMdZo1O6hMcg9": {
+          "opcode": "sensing_of",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OBJECT": [
+              1,
+              [
+                10,
+                "Car"
+              ]
+            ]
+          },
+          "fields": {
+            "PROPERTY": [
+              "y position"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 100,
+          "y": 5860
+        },
+        "jq3cVpNaRVBwSbFUANc5": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "vwNJzvtcMdZo1O6hMcg9"
+            ],
+            "OPERAND2": [
+              1,
+              [
+                4,
+                160
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 160,
+          "y": 5680
+        },
+        "uM3beu7oMbIxwAQXa8mk": {
+          "opcode": "control_if",
+          "next": "i7t1NG0YzZymRMzovPe5",
+          "parent": "swYHshcIR95jmpcvybaF",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "jq3cVpNaRVBwSbFUANc5"
+            ],
+            "SUBSTACK": [
+              2,
+              "pccNwCz3uZV43McSihVa"
+            ],
+            "SUBSTACK2": [
+              2,
+              null
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 100,
+          "y": 400
+        },
+        "pv7EC9RNb4lU9GFPjrfu": {
+          "opcode": "motion_sety",
+          "next": null,
+          "parent": "i7t1NG0YzZymRMzovPe5",
+          "inputs": {
+            "Y": [
+              1,
+              [
+                4,
+                -160
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "3GEZW66bK4Sv1p0vbnZN": {
+          "opcode": "sensing_of",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OBJECT": [
+              1,
+              [
+                10,
+                "Car"
+              ]
+            ]
+          },
+          "fields": {
+            "PROPERTY": [
+              "y position"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 190,
+          "y": 6190
+        },
+        "QuULcT1G2MHNiReabzDg": {
+          "opcode": "operator_lt",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "3GEZW66bK4Sv1p0vbnZN"
+            ],
+            "OPERAND2": [
+              1,
+              [
+                4,
+                -160
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 6040
+        },
+        "i7t1NG0YzZymRMzovPe5": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "uM3beu7oMbIxwAQXa8mk",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "QuULcT1G2MHNiReabzDg"
+            ],
+            "SUBSTACK": [
+              2,
+              "pv7EC9RNb4lU9GFPjrfu"
+            ],
+            "SUBSTACK2": [
+              2,
+              null
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 110,
+          "y": 460
+        },
+        "sdffgUvvL4JbswL9LUlK": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "SeuZzzuXBzlH18pg6Fnb",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "m76HKOAryFkkBnklIvhW"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 70,
+          "y": 220
+        }
+      },
+      "comments": {},
+      "costumes": [
+        {
+          "name": "Car",
+          "dataFormat": "svg",
+          "assetId": "5acad5f45cdcb149e1c4ce3943ce247b",
+          "md5ext": "5acad5f45cdcb149e1c4ce3943ce247b.svg",
+          "rotationCenterX": 24,
+          "rotationCenterY": 24
+        }
+      ],
+      "sounds": [],
+      "currentCostume": 0,
+      "volume": 100,
+      "layerOrder": 1,
+      "visible": true,
+      "x": 0,
+      "y": -120,
+      "size": 100,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    },
+    {
+      "isStage": false,
+      "name": "Traffic",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "GV1La1NpWoUq6kzzSm32": {
+          "opcode": "event_whenflagclicked",
+          "next": "s6NphZsSQRQYShZZzqc7",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "s6NphZsSQRQYShZZzqc7": {
+          "opcode": "motion_gotoxy",
+          "next": "v7mUAguW2zjhAY65oS52",
+          "parent": "GV1La1NpWoUq6kzzSm32",
+          "inputs": {
+            "X": [
+              1,
+              [
+                4,
+                60
+              ]
+            ],
+            "Y": [
+              1,
+              [
+                4,
+                120
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "u0GLiCTkiBmdIiUD6TXf": {
+          "opcode": "motion_changeyby",
+          "next": "5tUNDi8LFtcyjWlYbQxA",
+          "parent": "v7mUAguW2zjhAY65oS52",
+          "inputs": {
+            "DY": [
+              1,
+              [
+                4,
+                -3
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "RcFYetQPYIdkGVgbXM1c": {
+          "opcode": "motion_sety",
+          "next": "LGc3jBW8NlWwsfAjfIp7",
+          "parent": "5tUNDi8LFtcyjWlYbQxA",
+          "inputs": {
+            "Y": [
+              1,
+              [
+                4,
+                160
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "bCnpQBvC9fSTI0QbVaS1": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                -180
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                180
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 70,
+          "y": 6550
+        },
+        "LGc3jBW8NlWwsfAjfIp7": {
+          "opcode": "motion_setx",
+          "next": null,
+          "parent": "RcFYetQPYIdkGVgbXM1c",
+          "inputs": {
+            "X": [
+              2,
+              "bCnpQBvC9fSTI0QbVaS1"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "5BDLTdMYJSU5xsBjrimH": {
+          "opcode": "sensing_of",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OBJECT": [
+              1,
+              [
+                10,
+                "Traffic"
+              ]
+            ]
+          },
+          "fields": {
+            "PROPERTY": [
+              "y position"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 160,
+          "y": 6880
+        },
+        "F70Hxo1H7gFI91RJKemH": {
+          "opcode": "operator_lt",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "5BDLTdMYJSU5xsBjrimH"
+            ],
+            "OPERAND2": [
+              1,
+              [
+                4,
+                -160
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 220,
+          "y": 6700
+        },
+        "5tUNDi8LFtcyjWlYbQxA": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "u0GLiCTkiBmdIiUD6TXf",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "F70Hxo1H7gFI91RJKemH"
+            ],
+            "SUBSTACK": [
+              2,
+              "RcFYetQPYIdkGVgbXM1c"
+            ],
+            "SUBSTACK2": [
+              2,
+              null
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "v7mUAguW2zjhAY65oS52": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "s6NphZsSQRQYShZZzqc7",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "u0GLiCTkiBmdIiUD6TXf"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 60,
+          "y": 160
+        }
+      },
+      "comments": {},
+      "costumes": [
+        {
+          "name": "Traffic",
+          "dataFormat": "svg",
+          "assetId": "aeb1cbecc0a222d19ae77653dd976375",
+          "md5ext": "aeb1cbecc0a222d19ae77653dd976375.svg",
+          "rotationCenterX": 24,
+          "rotationCenterY": 24
+        }
+      ],
+      "sounds": [],
+      "currentCostume": 0,
+      "volume": 100,
+      "layerOrder": 2,
+      "visible": true,
+      "x": 60,
+      "y": 120,
+      "size": 100,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    }
+  ],
+  "monitors": [],
+  "extensions": [],
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "0.0.0",
+    "agent": "scratchmcp"
+  }
+}

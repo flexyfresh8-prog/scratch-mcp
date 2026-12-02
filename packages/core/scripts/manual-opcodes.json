@@ -1,0 +1,266 @@
+{
+  "control_stop": {
+    "category": "control",
+    "message0": "stop %1",
+    "args0": [{ "type": "field_dropdown", "name": "STOP_OPTION", "options": [["all", "all"], ["this script", "this script"]] }],
+    "extensions": ["colours_control", "shape_statement"]
+  },
+  "event_whenbackdropswitchesto": {
+    "category": "events",
+    "message0": "when backdrop switches to %1",
+    "args0": [{ "type": "input_value", "name": "BACKDROP" }],
+    "extensions": ["colours_event", "shape_hat"]
+  },
+  "procedures_call": {
+    "category": "procedures",
+    "extensions": ["colours_more", "shape_statement", "procedure_call_contextmenu"],
+    "mutation": true,
+    "note": "inputs ARG0..ARGn are input_value per mutation.argumentids; fields none"
+  },
+  "procedures_prototype": {
+    "category": "procedures",
+    "extensions": ["colours_more", "shape_hat", "procedure_prototype_contextmenu"],
+    "mutation": true
+  },
+  "procedures_declaration": {
+    "category": "procedures",
+    "extensions": ["colours_more", "shape_hat", "procedure_declaration_contextmenu"],
+    "mutation": true
+  },
+  "event_whenthisspriteclicked": {
+    "category": "events",
+    "message0": "when this sprite clicked",
+    "extensions": ["colours_event", "shape_hat"]
+  },
+  "event_whenstageclicked": {
+    "category": "events",
+    "message0": "when stage clicked",
+    "extensions": ["colours_event", "shape_hat"]
+  },
+  "event_whenkeypressed": {
+    "category": "events",
+    "message0": "when %1 key pressed",
+    "args0": [{ "type": "input_value", "name": "KEY_OPTION" }],
+    "extensions": ["colours_event", "shape_hat"]
+  },
+  "event_whengreaterthan": {
+    "category": "events",
+    "message0": "when %1 > %2",
+    "args0": [
+      { "type": "field_dropdown", "name": "WHENGREATERTHANMENU", "options": [["timer", "timer"], ["loudness", "loudness"]] },
+      { "type": "input_value", "name": "VALUE" }
+    ],
+    "extensions": ["colours_event", "shape_hat"]
+  },
+  "event_whenbroadcastreceived": {
+    "category": "events",
+    "message0": "when I receive %1",
+    "args0": [{ "type": "field_dropdown", "name": "BROADCAST_OPTION" }],
+    "extensions": ["colours_event", "shape_hat"]
+  },
+  "event_whenflagclicked": {
+    "category": "events",
+    "message0": "when %1 clicked",
+    "args0": [{ "type": "field_image", "src": "green-flag.svg", "width": 24, "height": 24, "alt": "flag" }],
+    "extensions": ["colours_event", "shape_hat"]
+  },
+  "event_whentouchingobject": {
+    "category": "events",
+    "message0": "when I start as a clone",
+    "extensions": ["colours_event", "shape_hat"]
+  },
+  "control_create_clone_of": {
+    "category": "control",
+    "message0": "create clone of %1",
+    "args0": [{ "type": "field_dropdown", "name": "CLONE_OPTION" }],
+    "extensions": ["colours_control", "shape_statement"]
+  },
+  "control_delete_this_clone": {
+    "category": "control",
+    "message0": "delete this clone",
+    "extensions": ["colours_control", "shape_statement"]
+  },
+  "looks_costumenumbername": {
+    "category": "looks",
+    "message0": "%1",
+    "args0": [{ "type": "input_value", "name": "NUMBER_NAME" }],
+    "extensions": ["colours_looks", "output_number"]
+  },
+  "sound_sounds_menu": { "category": "sound", "menu": true },
+  "sensing_of": {
+    "category": "sensing",
+    "message0": "%1 of %2",
+    "args0": [
+      { "type": "field_dropdown", "name": "PROPERTY", "options": [["x position", "x position"], ["y position", "y position"], ["direction", "direction"], ["costume #", "costume #"], ["costume name", "costume name"], ["size", "size"], ["volume", "volume"]] },
+      { "type": "input_value", "name": "OBJECT" }
+    ],
+    "extensions": ["colours_sensing", "output_number"]
+  },
+  "sensing_touchingobjectmenu": { "category": "sensing", "menu": true },
+  "sensing_distancetomenu": { "category": "sensing", "menu": true },
+  "sensing_of_object_menu": { "category": "sensing", "menu": true },
+  "motion_pointtowards_menu": { "category": "motion", "menu": true },
+  "motion_goto_menu": { "category": "motion", "menu": true },
+  "motion_glideto_menu": { "category": "motion", "menu": true },
+  "looks_costume": { "category": "looks", "menu": true },
+  "looks_backdrops": { "category": "looks", "menu": true },
+  "control_create_clone_of_menu": { "category": "control", "menu": true },
+
+  "pen_clear": { "category": "pen", "message0": "erase all", "extensions": ["pen_extension", "shape_statement"] },
+  "pen_stamp": { "category": "pen", "message0": "stamp", "extensions": ["pen_extension", "shape_statement"] },
+  "pen_penDown": { "category": "pen", "message0": "pen down", "extensions": ["pen_extension", "shape_statement"] },
+  "pen_penUp": { "category": "pen", "message0": "pen up", "extensions": ["pen_extension", "shape_statement"] },
+  "pen_setPenColorToColor": {
+    "category": "pen", "message0": "set pen color to %1",
+    "args0": [{ "type": "input_value", "name": "COLOR" }],
+    "extensions": ["pen_extension", "shape_statement"]
+  },
+  "pen_changePenColorParamBy": {
+    "category": "pen", "message0": "change pen %1 by %2",
+    "args0": [
+      { "type": "field_dropdown", "name": "COLOR_PARAM", "options": [["color", "color"], ["saturation", "saturation"], ["brightness", "brightness"], ["transparency", "transparency"]] },
+      { "type": "input_value", "name": "VALUE" }
+    ],
+    "extensions": ["pen_extension", "shape_statement"]
+  },
+  "pen_setPenColorParamTo": {
+    "category": "pen", "message0": "set pen %1 to %2",
+    "args0": [
+      { "type": "field_dropdown", "name": "COLOR_PARAM", "options": [["color", "color"], ["saturation", "saturation"], ["brightness", "brightness"], ["transparency", "transparency"]] },
+      { "type": "input_value", "name": "VALUE" }
+    ],
+    "extensions": ["pen_extension", "shape_statement"]
+  },
+  "pen_changePenSizeBy": {
+    "category": "pen", "message0": "change pen size by %1",
+    "args0": [{ "type": "input_value", "name": "SIZE" }],
+    "extensions": ["pen_extension", "shape_statement"]
+  },
+  "pen_setPenSizeTo": {
+    "category": "pen", "message0": "set pen size to %1",
+    "args0": [{ "type": "input_value", "name": "SIZE" }],
+    "extensions": ["pen_extension", "shape_statement"]
+  },
+  "pen_getPenColor": { "category": "pen", "message0": "%1", "args0": [{ "type": "input_value", "name": "COLOR_PARAM" }], "extensions": ["pen_extension", "output_number"] },
+
+  "music_playDrumForBeats": {
+    "category": "music", "message0": "play drum %1 for %2 beats",
+    "args0": [
+      { "type": "input_value", "name": "DRUM" },
+      { "type": "input_value", "name": "BEATS" }
+    ],
+    "extensions": ["music_extension", "shape_statement"]
+  },
+  "music_restForBeats": {
+    "category": "music", "message0": "rest for %1 beats",
+    "args0": [{ "type": "input_value", "name": "BEATS" }],
+    "extensions": ["music_extension", "shape_statement"]
+  },
+  "music_playNoteForBeats": {
+    "category": "music", "message0": "play note %1 for %2 beats",
+    "args0": [
+      { "type": "input_value", "name": "NOTE" },
+      { "type": "input_value", "name": "BEATS" }
+    ],
+    "extensions": ["music_extension", "shape_statement"]
+  },
+  "music_setInstrumentTo": {
+    "category": "music", "message0": "set instrument to %1",
+    "args0": [{ "type": "field_dropdown", "name": "INSTRUMENT", "options": [] }],
+    "extensions": ["music_extension", "shape_statement"]
+  },
+  "music_changeInstrumentBy": {
+    "category": "music", "message0": "change instrument by %1",
+    "args0": [{ "type": "input_value", "name": "NUMBER" }],
+    "extensions": ["music_extension", "shape_statement"]
+  },
+  "music_setTempoTo": {
+    "category": "music", "message0": "set tempo to %1 BPM",
+    "args0": [{ "type": "input_value", "name": "TEMPO" }],
+    "extensions": ["music_extension", "shape_statement"]
+  },
+  "music_changeTempoBy": {
+    "category": "music", "message0": "change tempo by %1",
+    "args0": [{ "type": "input_value", "name": "NUMBER" }],
+    "extensions": ["music_extension", "shape_statement"]
+  },
+  "music_getTempo": {
+    "category": "music", "message0": "tempo",
+    "extensions": ["music_extension", "output_number"]
+  },
+  "sound_stopallsounds": { "category": "sound", "message0": "stop all sounds", "extensions": ["sound_extension", "shape_statement"] },
+  "sound_setEffectTo": {
+    "category": "sound", "message0": "set sound effect to %1",
+    "args0": [
+      { "type": "field_dropdown", "name": "EFFECT", "options": [["pitch", "pitch"], ["pan", "pan"]] },
+      { "type": "input_value", "name": "VALUE" }
+    ],
+    "extensions": ["sound_extension", "shape_statement"]
+  },
+  "sound_changeEffectBy": {
+    "category": "sound", "message0": "change sound effect %1 by %2",
+    "args0": [
+      { "type": "field_dropdown", "name": "EFFECT", "options": [["pitch", "pitch"], ["pan", "pan"]] },
+      { "type": "input_value", "name": "VALUE" }
+    ],
+    "extensions": ["sound_extension", "shape_statement"]
+  },
+  "sound_clearEffects": { "category": "sound", "message0": "clear sound effects", "extensions": ["sound_extension", "shape_statement"] },
+  "sound_playUntilDone": {
+    "category": "sound", "message0": "play sound %1 until done",
+    "args0": [{ "type": "input_value", "name": "SOUND_MENU" }],
+    "extensions": ["sound_extension", "shape_statement"]
+  },
+  "sound_changeVolumeBy": {
+    "category": "sound", "message0": "change volume by %1",
+    "args0": [{ "type": "input_value", "name": "VOLUME" }],
+    "extensions": ["sound_extension", "shape_statement"]
+  },
+  "sound_setVolumeTo": {
+    "category": "sound", "message0": "set volume to %1%",
+    "args0": [{ "type": "input_value", "name": "VOLUME" }],
+    "extensions": ["sound_extension", "shape_statement"]
+  },
+
+  "text2speech_speak": {
+    "category": "text2speech", "message0": "speak %1",
+    "args0": [{ "type": "input_value", "name": "TEXT" }],
+    "extensions": ["text2speech_extension", "shape_statement"]
+  },
+  "text2speech_speakAndWait": {
+    "category": "text2speech", "message0": "speak %1 and wait",
+    "args0": [{ "type": "input_value", "name": "TEXT" }],
+    "extensions": ["text2speech_extension", "shape_statement"]
+  },
+  "text2speech_setVoiceTo": {
+    "category": "text2speech", "message0": "set voice to %1",
+    "args0": [{ "type": "field_dropdown", "name": "VOICE", "options": [] }],
+    "extensions": ["text2speech_extension", "shape_statement"]
+  },
+  "text2speech_setLanguageTo": {
+    "category": "text2speech", "message0": "set language to %1",
+    "args0": [{ "type": "input_value", "name": "LANGUAGE" }],
+    "extensions": ["text2speech_extension", "shape_statement"]
+  },
+
+  "video_sensing": { "category": "videoSensing", "message0": "%1", "args0": [{ "type": "input_value", "name": "VIDEO_STATE" }], "extensions": ["videoSensing_extension", "shape_statement"] },
+  "video_turn_video_on": { "category": "videoSensing", "message0": "turn video %1", "args0": [{ "type": "field_dropdown", "name": "VIDEO_STATE", "options": [["on", "on"], ["off", "off"], ["on-flipped", "on-flipped"]] }], "extensions": ["videoSensing_extension", "shape_statement"] },
+  "video_setVideoTransparency": {
+    "category": "videoSensing", "message0": "set video transparency to %1",
+    "args0": [{ "type": "input_value", "name": "TRANSPARENCY" }],
+    "extensions": ["videoSensing_extension", "shape_statement"]
+  },
+  "video_whenMotionGreaterThan": {
+    "category": "videoSensing", "message0": "when video motion > %1",
+    "args0": [{ "type": "input_value", "name": "MOTION" }],
+    "extensions": ["videoSensing_extension", "shape_hat"]
+  },
+  "sensing_video": {
+    "category": "sensing", "message0": "video %1 on %2",
+    "args0": [
+      { "type": "field_dropdown", "name": "VIDEO_STATE", "options": [["on", "on"], ["off", "off"], ["on-flipped", "on-flipped"]] },
+      { "type": "field_dropdown", "name": "VIDEO_ATTRIBUTE", "options": [["motion", "motion"], ["direction", "direction"]] }
+    ],
+    "extensions": ["videoSensing_extension", "output_number"]
+  }
+}

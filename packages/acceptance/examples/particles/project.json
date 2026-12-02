@@ -1,0 +1,1040 @@
+{
+  "targets": [
+    {
+      "isStage": true,
+      "name": "Stage",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {},
+      "comments": {},
+      "costumes": [
+        {
+          "name": "backdrop1",
+          "dataFormat": "svg",
+          "assetId": "b85c97434934ece9b941c3187e958e3e",
+          "md5ext": "b85c97434934ece9b941c3187e958e3e.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "name": "space",
+          "dataFormat": "svg",
+          "assetId": "a1b1eeeb0f811c49ca0be13b0cd1b3ac",
+          "md5ext": "a1b1eeeb0f811c49ca0be13b0cd1b3ac.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ],
+      "sounds": [],
+      "currentCostume": 0,
+      "volume": 100,
+      "layerOrder": 0,
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on"
+    },
+    {
+      "isStage": false,
+      "name": "Emitter",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "615SFabW2JCBtfj1tPi7": {
+          "opcode": "event_whenflagclicked",
+          "next": "0JY24cABXWHwEUNpDR7M",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "a9MlL1NXAqACgDPM0fWn": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                -3
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                3
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 220,
+          "y": 11500
+        },
+        "PeuNchOGwF1paY5P9t2x": {
+          "opcode": "looks_changesizeby",
+          "next": "btFwE1bDGO8e3QkHLFTg",
+          "parent": "0JY24cABXWHwEUNpDR7M",
+          "inputs": {
+            "CHANGE": [
+              2,
+              "a9MlL1NXAqACgDPM0fWn"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "btFwE1bDGO8e3QkHLFTg": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "PeuNchOGwF1paY5P9t2x",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                0.1
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "0JY24cABXWHwEUNpDR7M": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "615SFabW2JCBtfj1tPi7",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "PeuNchOGwF1paY5P9t2x"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        }
+      },
+      "comments": {},
+      "costumes": [
+        {
+          "name": "Emitter",
+          "dataFormat": "svg",
+          "assetId": "b3cc4cebf28b16a94993f387e8898304",
+          "md5ext": "b3cc4cebf28b16a94993f387e8898304.svg",
+          "rotationCenterX": 24,
+          "rotationCenterY": 24
+        }
+      ],
+      "sounds": [],
+      "currentCostume": 0,
+      "volume": 100,
+      "layerOrder": 1,
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    },
+    {
+      "isStage": false,
+      "name": "Particle",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "uWRKNgYSPOGju0jLXx3r": {
+          "opcode": "event_whenflagclicked",
+          "next": "2ALpgCOTSpY9d36Zkcd8",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "2ALpgCOTSpY9d36Zkcd8": {
+          "opcode": "looks_hide",
+          "next": "rXrO2INQlwN1K3ShhIyd",
+          "parent": "uWRKNgYSPOGju0jLXx3r",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "rSz73zBn3MDpiYIEb5wU": {
+          "opcode": "control_create_clone_of",
+          "next": "efPXcqLbn14MP4ZlN8d7",
+          "parent": "rXrO2INQlwN1K3ShhIyd",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "efPXcqLbn14MP4ZlN8d7": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "rSz73zBn3MDpiYIEb5wU",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                0.02
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "rXrO2INQlwN1K3ShhIyd": {
+          "opcode": "control_repeat",
+          "next": "EQipGwlSQX0ajdD21Wat",
+          "parent": "2ALpgCOTSpY9d36Zkcd8",
+          "inputs": {
+            "TIMES": [
+              1,
+              [
+                4,
+                60
+              ]
+            ],
+            "SUBSTACK": [
+              2,
+              "rSz73zBn3MDpiYIEb5wU"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 60,
+          "y": 160
+        },
+        "EQipGwlSQX0ajdD21Wat": {
+          "opcode": "control_start_as_clone",
+          "next": "mtAKUHCJa2RvwWeD721s",
+          "parent": "rXrO2INQlwN1K3ShhIyd",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 70,
+          "y": 220
+        },
+        "mtAKUHCJa2RvwWeD721s": {
+          "opcode": "looks_show",
+          "next": "lryfSjRV7h3h5xQmB3ya",
+          "parent": "EQipGwlSQX0ajdD21Wat",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 80,
+          "y": 280
+        },
+        "arg1fyBKIncTdu49GVgu": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                30
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                80
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 190,
+          "y": 7390
+        },
+        "lryfSjRV7h3h5xQmB3ya": {
+          "opcode": "looks_seteffectto",
+          "next": "UUuT3TG0QJcbNZQTfW7h",
+          "parent": "mtAKUHCJa2RvwWeD721s",
+          "inputs": {
+            "VALUE": [
+              2,
+              "arg1fyBKIncTdu49GVgu"
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "ghost"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 90,
+          "y": 340
+        },
+        "kWr5wruWqrWjOW2OOMDm": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                20
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                120
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 130,
+          "y": 7570
+        },
+        "UUuT3TG0QJcbNZQTfW7h": {
+          "opcode": "looks_setsizeto",
+          "next": "JP7vZzq5JIfGnKMg8Wgm",
+          "parent": "lryfSjRV7h3h5xQmB3ya",
+          "inputs": {
+            "SIZE": [
+              2,
+              "kWr5wruWqrWjOW2OOMDm"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 100,
+          "y": 400
+        },
+        "oHgYwh2x11UrWhh70YLa": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                -220
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                220
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 70,
+          "y": 7750
+        },
+        "ABIJfHxWVI0cUJgRQaCL": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                -160
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                160
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 220,
+          "y": 7900
+        },
+        "JP7vZzq5JIfGnKMg8Wgm": {
+          "opcode": "motion_gotoxy",
+          "next": "vCIrufkxOF2WkhYdyrsn",
+          "parent": "UUuT3TG0QJcbNZQTfW7h",
+          "inputs": {
+            "X": [
+              2,
+              "oHgYwh2x11UrWhh70YLa"
+            ],
+            "Y": [
+              2,
+              "ABIJfHxWVI0cUJgRQaCL"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 110,
+          "y": 460
+        },
+        "WpOh7nAJm5iuyJVUOpKz": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                0
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                360
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 160,
+          "y": 8080
+        },
+        "vCIrufkxOF2WkhYdyrsn": {
+          "opcode": "motion_pointindirection",
+          "next": "4hpmuJUYDV4EnNnIjQmk",
+          "parent": "JP7vZzq5JIfGnKMg8Wgm",
+          "inputs": {
+            "DIRECTION": [
+              2,
+              "WpOh7nAJm5iuyJVUOpKz"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 120,
+          "y": 520
+        },
+        "5HnhKW9Chufw3hESFkGI": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                2
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                8
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 100,
+          "y": 8260
+        },
+        "cij4FeyG1ufGfr1h42an": {
+          "opcode": "motion_movesteps",
+          "next": "bxt7m36nD5ElfQlkzKok",
+          "parent": "4hpmuJUYDV4EnNnIjQmk",
+          "inputs": {
+            "STEPS": [
+              2,
+              "5HnhKW9Chufw3hESFkGI"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "BGdlsOBw7qlTXRRweCi0": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                -30
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                30
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 8440
+        },
+        "bxt7m36nD5ElfQlkzKok": {
+          "opcode": "motion_turnright",
+          "next": "eWdqUFVMqrPaagb0RQTE",
+          "parent": "cij4FeyG1ufGfr1h42an",
+          "inputs": {
+            "DEGREES": [
+              2,
+              "BGdlsOBw7qlTXRRweCi0"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 50,
+          "y": 100
+        },
+        "HqWW6ZnD0Tc0VJxBQUiX": {
+          "opcode": "sensing_of",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OBJECT": [
+              1,
+              [
+                10,
+                "Particle"
+              ]
+            ]
+          },
+          "fields": {
+            "PROPERTY": [
+              "direction"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 70,
+          "y": 8950
+        },
+        "4gp7kXhp3rDLk9g9O2aS": {
+          "opcode": "operator_add",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "NUM1": [
+              1,
+              [
+                4,
+                0
+              ]
+            ],
+            "NUM2": [
+              2,
+              "HqWW6ZnD0Tc0VJxBQUiX"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 130,
+          "y": 8770
+        },
+        "kHOdVjmdPjBhKp32bTjZ": {
+          "opcode": "operator_add",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "NUM1": [
+              2,
+              "4gp7kXhp3rDLk9g9O2aS"
+            ],
+            "NUM2": [
+              1,
+              [
+                4,
+                180
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 190,
+          "y": 8590
+        },
+        "rj674Cg7rRlaZKauGPwb": {
+          "opcode": "motion_pointindirection",
+          "next": null,
+          "parent": "eWdqUFVMqrPaagb0RQTE",
+          "inputs": {
+            "DIRECTION": [
+              2,
+              "kHOdVjmdPjBhKp32bTjZ"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "P9pTSBzKVxacIAjCAdgj": {
+          "opcode": "sensing_of",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OBJECT": [
+              1,
+              [
+                10,
+                "Particle"
+              ]
+            ]
+          },
+          "fields": {
+            "PROPERTY": [
+              "x position"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 100,
+          "y": 9460
+        },
+        "JdquzDucUjkf9gjaRrmk": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "P9pTSBzKVxacIAjCAdgj"
+            ],
+            "OPERAND2": [
+              1,
+              [
+                4,
+                230
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 160,
+          "y": 9280
+        },
+        "KB38YdUtN5afkvrwVqtK": {
+          "opcode": "sensing_of",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OBJECT": [
+              1,
+              [
+                10,
+                "Particle"
+              ]
+            ]
+          },
+          "fields": {
+            "PROPERTY": [
+              "x position"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 190,
+          "y": 9790
+        },
+        "uJiFSedntjUU1fkQ4uqq": {
+          "opcode": "operator_lt",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "KB38YdUtN5afkvrwVqtK"
+            ],
+            "OPERAND2": [
+              1,
+              [
+                4,
+                -230
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 9640
+        },
+        "ZSEpWKLm5WepXE1Y1082": {
+          "opcode": "operator_or",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "JdquzDucUjkf9gjaRrmk"
+            ],
+            "OPERAND2": [
+              2,
+              "uJiFSedntjUU1fkQ4uqq"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 220,
+          "y": 9100
+        },
+        "eWdqUFVMqrPaagb0RQTE": {
+          "opcode": "control_if",
+          "next": "1qgNMOh7wpm6tLRgs8re",
+          "parent": "bxt7m36nD5ElfQlkzKok",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ZSEpWKLm5WepXE1Y1082"
+            ],
+            "SUBSTACK": [
+              2,
+              "rj674Cg7rRlaZKauGPwb"
+            ],
+            "SUBSTACK2": [
+              2,
+              null
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 60,
+          "y": 160
+        },
+        "mK2X0b904mpjb7VrvLNu": {
+          "opcode": "operator_add",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "NUM1": [
+              1,
+              [
+                4,
+                0
+              ]
+            ],
+            "NUM2": [
+              1,
+              [
+                4,
+                360
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 70,
+          "y": 10150
+        },
+        "CVmuNFdnZfWyRr8LO3AS": {
+          "opcode": "sensing_of",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OBJECT": [
+              1,
+              [
+                10,
+                "Particle"
+              ]
+            ]
+          },
+          "fields": {
+            "PROPERTY": [
+              "direction"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 220,
+          "y": 10300
+        },
+        "gjiMhS29egseEeEefJfv": {
+          "opcode": "operator_add",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "NUM1": [
+              2,
+              "mK2X0b904mpjb7VrvLNu"
+            ],
+            "NUM2": [
+              2,
+              "CVmuNFdnZfWyRr8LO3AS"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 130,
+          "y": 9970
+        },
+        "R5exoICGy5HL93phcxT7": {
+          "opcode": "motion_pointindirection",
+          "next": null,
+          "parent": "1qgNMOh7wpm6tLRgs8re",
+          "inputs": {
+            "DIRECTION": [
+              2,
+              "gjiMhS29egseEeEefJfv"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 40
+        },
+        "yBXA04SJUHfX1TVP4jDV": {
+          "opcode": "sensing_of",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OBJECT": [
+              1,
+              [
+                10,
+                "Particle"
+              ]
+            ]
+          },
+          "fields": {
+            "PROPERTY": [
+              "y position"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 40,
+          "y": 10840
+        },
+        "1LsdCLT8Z9PAJx1eBmAg": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "yBXA04SJUHfX1TVP4jDV"
+            ],
+            "OPERAND2": [
+              1,
+              [
+                4,
+                170
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 100,
+          "y": 10660
+        },
+        "U459bsAfFdugeXWyrNUY": {
+          "opcode": "sensing_of",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OBJECT": [
+              1,
+              [
+                10,
+                "Particle"
+              ]
+            ]
+          },
+          "fields": {
+            "PROPERTY": [
+              "y position"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false,
+          "x": 130,
+          "y": 11170
+        },
+        "OPvaf3O64pRLcsd3DoyL": {
+          "opcode": "operator_lt",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "U459bsAfFdugeXWyrNUY"
+            ],
+            "OPERAND2": [
+              1,
+              [
+                4,
+                -170
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 190,
+          "y": 10990
+        },
+        "msw2uPUFnzjraNswhobD": {
+          "opcode": "operator_or",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "1LsdCLT8Z9PAJx1eBmAg"
+            ],
+            "OPERAND2": [
+              2,
+              "OPvaf3O64pRLcsd3DoyL"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 160,
+          "y": 10480
+        },
+        "1qgNMOh7wpm6tLRgs8re": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "eWdqUFVMqrPaagb0RQTE",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "msw2uPUFnzjraNswhobD"
+            ],
+            "SUBSTACK": [
+              2,
+              "R5exoICGy5HL93phcxT7"
+            ],
+            "SUBSTACK2": [
+              2,
+              null
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 70,
+          "y": 220
+        },
+        "4hpmuJUYDV4EnNnIjQmk": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "vCIrufkxOF2WkhYdyrsn",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "cij4FeyG1ufGfr1h42an"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "x": 130,
+          "y": 580
+        }
+      },
+      "comments": {},
+      "costumes": [
+        {
+          "name": "Particle",
+          "dataFormat": "svg",
+          "assetId": "351406b938a4be2de485f2c1c8f00ab1",
+          "md5ext": "351406b938a4be2de485f2c1c8f00ab1.svg",
+          "rotationCenterX": 24,
+          "rotationCenterY": 24
+        }
+      ],
+      "sounds": [],
+      "currentCostume": 0,
+      "volume": 100,
+      "layerOrder": 2,
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    }
+  ],
+  "monitors": [],
+  "extensions": [],
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "0.0.0",
+    "agent": "scratchmcp"
+  }
+}
